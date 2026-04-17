@@ -1,5 +1,9 @@
 .env
+.local/
 __pycache__/
 *.pyc
+*.pyo
 .python-version
-.local/
+*.egg-info/
+.venv/
+venv/

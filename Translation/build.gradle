@@ -53,6 +53,13 @@ dependencies {
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testImplementation 'org.springframework.security:spring-security-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+	//amazon
+	implementation platform('software.amazon.awssdk:bom:2.25.6')
+	implementation 'software.amazon.awssdk:s3'
+	implementation 'software.amazon.awssdk:secretsmanager'  // just add, no version
+	implementation 'software.amazon.awssdk:ses'
+
 }
 
 tasks.named('test') {
